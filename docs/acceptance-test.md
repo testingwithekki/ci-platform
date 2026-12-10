@@ -37,3 +37,7 @@ Publish only after automated gates pass and the live evidence proves signature
 verification, concurrency, durable reports, normal cleanup, and external runner
 diagnostics. Clearly label preserved resources or manual demonstration switches
 as lab-only behavior.
+
+Recorded live run links, cold-boot and execution timings, failure-archiving
+evidence, and post-hardening verification runs are documented in
+[`../EXPERIMENT-V2.md`](../EXPERIMENT-V2.md).
